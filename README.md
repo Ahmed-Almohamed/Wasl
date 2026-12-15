@@ -1,14 +1,16 @@
 <div align="center">
 
-# وصل · Wasl
+# Wasl
 
-### Sales, inventory and after-sales service in one Arabic workspace
+### A mobile-first workspace for sales, inventory and field service
 
 **Product design & full-stack development** · [Ahmed Almohamed](https://github.com/Ahmed-Almohamed)
 
-[The workflow](#a-device-goes-in-for-repair) · [Mobile experience](#a-dashboard-built-for-phones) · [Engineering](#engineering-decisions) · [بالعربي](#عن-المشروع)
+[The workflow](#a-device-goes-in-for-repair) · [Mobile experience](#a-dashboard-built-for-phones) · [Engineering](#engineering-decisions)
 
 </div>
+
+I designed and built Wasl to help teams follow a device from its first sale through installation, repairs and returns. My work covered the interface, permissions, stock ledger, data migration and deployment.
 
 ![Arabic dashboard showing sales, field operations and technical support](images/desktop.png)
 
@@ -44,16 +46,6 @@ The interface starts in Arabic, with right-to-left navigation, large touch targe
 - **Data migration.** I preserved source references, reconciled opening balances and checked imported records without replaying past stock movements.
 
 **Stack** · JavaScript · HTML · CSS · Node.js · SQLite · Cloudflare Workers · D1
-
-<div dir="rtl">
-
-## عن المشروع
-
-طوّرت «وصل» ليجمع المبيعات والمخزون والتشغيل الميداني والدعم الفني في تطبيق عربي واحد. صمّمت الواجهة للجوال والكمبيوتر، وبنيت إدارة الصلاحيات وقواعد البيانات ومسارات العمل والاختبارات، ونقلت السجلات من أنظمة سابقة مع التحقق من الأرصدة.
-
-من شاشة واحدة يعرف الموظف أي جهاز انشحن للعميل وأي جهاز ما رجع بعد. ويقدر المدير يفتح تفاصيل أي حالة، يراجع سبب الإلغاء، ويتأكد من رجوع الكمية لنفس المستودع أو عهدة الفني.
-
-</div>
 
 ---
 
